@@ -107,6 +107,69 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
   filter: drop-shadow(.6rem 1rem 1rem rgb(22 13 7 / 42%));
 }
 
+.screenshots {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+  border-bottom: 1px solid var(--line);
+}
+.screenshots h2 { margin-bottom: 1.35rem; }
+.screenshot-devices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin-bottom: 1.25rem;
+}
+.screenshot-devices a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .45rem .9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.screenshot-devices a:hover,
+.screenshot-devices a[aria-selected="true"] {
+  border-color: var(--accent);
+  color: var(--ink);
+}
+.screenshot-devices [aria-selected="true"] { background: var(--panel); }
+.screenshot-panel { margin-top: 1.3rem; }
+.screenshot-device-title { margin-bottom: .8rem; font-size: 1.3rem; }
+.screenshot-strip {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(.8rem, 1.8vw, 1.35rem);
+  overflow-x: auto;
+  margin: 0;
+  padding: .25rem .15rem 1rem;
+  list-style: none;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: .15rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) var(--panel);
+}
+.screenshot-strip:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.screenshot-strip li { flex: 0 0 auto; scroll-snap-align: start; }
+.screenshot-strip img {
+  width: clamp(10rem, 19vw, 14rem);
+  height: auto;
+  border-radius: .7rem;
+  box-shadow: 0 .6rem 1.5rem rgb(31 22 15 / 16%);
+}
+.screenshot-panel[id="screenshots-ipad"] .screenshot-strip img {
+  width: clamp(16rem, 35vw, 25rem);
+}
+.screenshot-panel[id="screenshots-watch"] .screenshot-strip img {
+  width: clamp(9rem, 15vw, 11rem);
+}
+.screenshot-panel[id="screenshots-duo-outer"] .screenshot-strip img,
+.screenshot-panel[id="screenshots-duo-inner"] .screenshot-strip img {
+  width: clamp(12rem, 23vw, 17rem);
+}
+.screenshot-panel[hidden] { display: none; }
+.screenshot-panel[role="tabpanel"] .screenshot-device-title { display: none; }
+
 .features { padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(3rem, 6vw, 5rem); }
 .feature-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.2rem, 2.2vw, 2rem); margin-top: 1.5rem; }
 .feature-art {
