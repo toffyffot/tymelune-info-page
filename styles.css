@@ -316,8 +316,8 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
   .masthead { gap: .65rem; padding-block: .85rem; }
   .brand { gap: .35rem; font-size: 1.55rem; }
   .brand img { width: 2.05rem; height: 2.05rem; }
-  .primary-nav { flex-wrap: wrap; gap: 0 .85rem; }
-  .primary-nav a { font-size: .875rem; }
+  .primary-nav { gap: 0 .85rem; }
+  .primary-nav a { font-size: .875rem; white-space: nowrap; }
   .hero { display: flex; align-items: flex-end; min-height: 31rem; }
   .hero-device { display: none; }
   .hero-landscape { object-position: 58% center; }
@@ -342,8 +342,11 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
   .contact-copy { padding: 2rem 1.5rem; }
 }
 
+@media (max-width: 36rem) {
+  .masthead { flex-direction: column; align-items: flex-start; gap: .25rem; }
+  .primary-nav { flex-wrap: wrap; gap: 0 .625rem; }
+}
+
 @media (max-width: 24rem) {
-  .masthead { flex-wrap: wrap; }
-  .primary-nav { gap: 0 1rem; }
   .hero-copy { padding-inline: 1.15rem; }
 }
