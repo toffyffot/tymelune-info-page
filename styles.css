@@ -296,7 +296,7 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
   color: var(--muted);
   font-size: .94rem;
 }
-.release-version, .release-latest { color: var(--accent); font-weight: 650; }
+.release-version, .release-latest, .release-upcoming { color: var(--accent); font-weight: 650; }
 .release h2 { font-size: clamp(1.65rem, 3vw, 2.3rem); }
 .release:target h2 { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .22em; }
 .release ul { margin: .85rem 0 0; padding-left: 1.3rem; }
